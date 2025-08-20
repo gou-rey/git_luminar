@@ -18,3 +18,13 @@ command for adding all untracked dfiles to staging area
 
 command for adding all staged items to local repository
   >git commit -m "commit message"
+
+command in changes in local repository to remotr repository
+>git push -u  remote_name branch_name
+ git push luminar master
+
+command for listing all branches
+git branch_name
+
+commit history
+git log
