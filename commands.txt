@@ -17,4 +17,4 @@ command for adding all untracked dfiles to staging area
  >git add -A 
 
 command for adding all staged items to local repository
-  >git add -m "commit message"
+  >git commit -m "commit message"
